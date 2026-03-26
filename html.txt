@@ -1,0 +1,98 @@
+1.Basic Structure
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page</title>
+</head>
+<body>
+</body>
+</html>
+
+lang="en" -> helps screen readers, SEO, translation
+charset="UTF-8" -> must be first for correct text decoding
+
+2. Script Loading
+
+*normal script (blocking)
+<script src="app.js"></script>
+
+  stops HTML parsing
+  downloads and runs JS
+  then continues
+*best practice (defer)
+<script src="app.js" defer></script>
+  downloads in parallel
+  runs after HTML is parsed
+  no blocking
+*async (use carefully)
+<script src="app.js" async></script>
+  runs anytime after download
+  order not guaranteed
+
+3. Semantic Tags
+
+<header></header>
+<nav></nav>
+<main></main>
+<section></section>
+<article></article>
+<footer></footer>
+
+  main -> only one
+  article -> independent content
+  section -> grouped content
+
+4. Forms (core)
+
+<form action="/api" method="POST">
+  <input type="text" name="username">
+  <input type="password" name="password">
+  <button type="submit">Submit</button>
+</form>
+  GET -> data in URL
+  POST -> data in body
+  name -> sent to server
+  id -> used in frontend
+
+5. Important Inputs
+
+<input type="email" required>
+<input type="number" min="1" max="10">
+<input type="file">
+<input type="checkbox">
+<input type="radio" name="group">
+
+6. Image (must know)
+
+<img src="img.jpg" alt="description" width="300" height="200">
+
+  alt is required
+  width/height prevents layout shift
+
+7. Anchor Tag
+
+<a href="https://example.com" target="_blank" rel="noopener noreferrer">
+  Open
+</a>
+
+  use rel="noopener noreferrer" for security
+  use <a> for navigation, <button> for actions
+    
+8. Layout Rules
+
+one main per page
+one h1 per page
+follow order: h1 -> h2 -> h3
+
+9. Table (basic)
+<table>
+  <thead>
+    <tr><th>Name</th><th>Marks</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Sid</td><td>90</td></tr>
+  </tbody>
+</table>
