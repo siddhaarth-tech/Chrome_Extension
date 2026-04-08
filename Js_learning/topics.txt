@@ -1,0 +1,12 @@
+1. Closures & various scope in JS
+2. Array & array method
+3. Objects & OOPS in JS
+4. Promise, async, await in JS
+5. Hoisting
+6. Deep Copy vs Shallow Copy
+7. Use of Spread & Rest Operators
+8. Arrow Functions
+9. localStorage
+10. String & few String methods
+11. Importance & Usage of this keyword
+12. Debouncing & Throttling 
